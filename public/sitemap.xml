@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/menu</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/matcha</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/vintage</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/about</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/contact</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/privacy</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://second-sips-demo.up.railway.app/thanks</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+</urlset>
