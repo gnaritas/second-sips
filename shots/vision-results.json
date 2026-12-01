@@ -1,0 +1,115 @@
+[
+ {
+  "file": "about_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "about_mobile.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. The \"About\" button in the header is misaligned with the \"Visit\" link.",
+   "2. The text \"Second Sips, and the person behind it\" is clipped/cut-off at the bottom.",
+   "3. The text \"Trinity, founder of Second Sips, on Instagram (reported by edhat, November 2026)\" is clipped/cut-off at the bottom.",
+   "4. The text \"Opening December 1, 2026 \u00b7 1230 State Street, Suite C\" is clipped/cut-off at the bottom.",
+   "5. The text \"1230 State Street, Suite C Santa Barbara, CA 93101\" is clipped/cut-off at the bottom.",
+   "6. The text \"hello@secondsips.com\" in the footer is clipped/cut-off at the bottom."
+  ]
+ },
+ {
+  "file": "contact_desktop.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. The map iframe is cut off on the right side, preventing the full display of the map and its controls."
+  ]
+ },
+ {
+  "file": "contact_mobile.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "index_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "index_mobile.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "matcha_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "matcha_mobile.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "menu_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "menu_mobile.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. Overlap: The \"Menu\" button in the header navigation overlaps with the \"Matcha\" link."
+  ]
+ },
+ {
+  "file": "notfound_desktop.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. The navigation links \"Vintage\", \"About\", and \"Visit\" in the header are misaligned with the rest of the navigation links, sitting slightly lower."
+  ]
+ },
+ {
+  "file": "notfound_mobile.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. Clipped/cut-off text: \"This page steeped too long.\" is cut off on the right side.",
+   "2. Cramped/unusable spacing: The navigation links \"Home Menu Matcha Vintage About Visit\" are too close together, especially \"About\" and \"Visit\" which are on a separate line with excessive spacing between them.",
+   "3. Cramped/unusable spacing: The footer navigation links \"Menu Matcha Vintage About Visit Privacy\" are too close together."
+  ]
+ },
+ {
+  "file": "privacy_desktop.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. Clipped/cut-off text: The title \"Privacy Policy \u2014 Second Sips\" is cut off on the right side of the viewport."
+  ]
+ },
+ {
+  "file": "privacy_mobile.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "thanks_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "thanks_mobile.png",
+  "verdict": "DEFECT",
+  "claims": [
+   "1. The navigation links \"Home\", \"Menu\", \"Matcha\", \"Vintage\", \"About\", and \"Visit\" are misaligned, with \"About\" and \"Visit\" appearing on a separate line and not centered with the other links.",
+   "2. The text \"Opening December 1, 2026 \u00b7 1230 State Street, Suite C\" is clipped/cut-off, with \"Suite C\" appearing on a new line.",
+   "3. The footer navigation links \"Menu\", \"Matcha\", \"Vintage\", \"About\", \"Visit\", and \"Privacy\" are misaligned, with \"Privacy\" appearing on a separate line and not centered with the other links."
+  ]
+ },
+ {
+  "file": "vintage_desktop.png",
+  "verdict": "CLEAN",
+  "claims": []
+ },
+ {
+  "file": "vintage_mobile.png",
+  "verdict": "CLEAN",
+  "claims": []
+ }
+]

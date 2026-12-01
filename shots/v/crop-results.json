@@ -1,0 +1,37 @@
+[
+ {
+  "file": "shots/v/about_mobile_bottom.png",
+  "verdict": "CLEAN",
+  "notes": ""
+ },
+ {
+  "file": "shots/v/thanks_mobile_bottom.png",
+  "verdict": "CLEAN",
+  "notes": ""
+ },
+ {
+  "file": "shots/v/privacy_head_right.png",
+  "verdict": "CLEAN",
+  "notes": ""
+ },
+ {
+  "file": "shots/v/contact_map_region.png",
+  "verdict": "DEFECT",
+  "notes": "The right side of the iframe box is cut off."
+ },
+ {
+  "file": "shots/v/notfound_mobile_top.png",
+  "verdict": "CLEAN",
+  "notes": ""
+ },
+ {
+  "file": "shots/v/notfound_head.png",
+  "verdict": "CLEAN",
+  "notes": ""
+ },
+ {
+  "file": "public/og.png",
+  "verdict": "DEFECT",
+  "notes": "The \"SANTA BARBARA\" text in the kicker line is slightly clipped on the right side. | The \"OPENING DEC 1 2026\" text in the round stamp is slightly overlapping the top and bottom edges of the inner circle."
+ }
+]

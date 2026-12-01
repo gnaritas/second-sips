@@ -85,8 +85,9 @@ def tw(txt, f):
 
 
 # kicker (kept short of the stamp column too)
-kick = "SPECIALTY MATCHA · CURATED VINTAGE · SANTA BARBARA"
-assert tw(kick, f_kick) <= TW + 40, "kicker overflow"
+kick = "SPECIALTY MATCHA · CURATED VINTAGE"
+kick_w = tw(kick, f_kick)
+assert kick_w <= TW, "kicker overflow"
 d.text((LM, 82), kick, font=f_kick, fill=BRASS)
 
 # headline auto-shrink, wraps to <=2 lines inside the text column
@@ -142,17 +143,21 @@ d.text((LM, rule_y + 24), meta, font=f_meta, fill=(203, 210, 190))
 
 # opening-day stamp: double ring, right side
 cx, cy, rr = W - LM - 108, 170, 104
+f_stamp1 = load(SERIF, 26)
+f_stamp2 = load(SERIF, 40)
 d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=BRASS, width=4)
 d.ellipse((cx - rr + 10, cy - rr + 10, cx + rr - 10, cy + rr - 10), outline=BRASS, width=1)
 t1 = "OPENING"
 t2 = "DEC 1"
 t3 = "2026"
 tb = d.textbbox((0, 0), t1, font=f_stamp1)
-d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy - 58), t1, font=f_stamp1, fill=CREAM)
+d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy - 64), t1, font=f_stamp1, fill=CREAM)
 tb = d.textbbox((0, 0), t2, font=f_stamp2)
+assert (tb[2] - tb[0]) / 2 <= 80, "stamp DEC1 too wide for inner ring"
 d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy - 24), t2, font=f_stamp2, fill=WHITE)
 tb = d.textbbox((0, 0), t3, font=f_stamp2)
-d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy + 26), t3, font=f_stamp2, fill=WHITE)
+assert (tb[2] - tb[0]) / 2 <= 70, "stamp 2026 too wide for inner ring bottom"
+d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy + 22), t3, font=f_stamp2, fill=WHITE)
 
 # bottom brass band
 d.rectangle((0, H - 12, W, H), fill=BRASS)
