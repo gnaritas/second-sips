@@ -187,6 +187,10 @@ def page(path, title, desc, body, extra_ld=(), form=False):
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{OG}">
 <meta property="og:site_name" content="{esc(SITE)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{OG}">
 <link rel="alternate icon" type="image/png" href="/pixel.gif">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/style.css">
